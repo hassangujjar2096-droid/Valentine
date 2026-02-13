@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//webuyanycar//EN
+BEGIN:VEVENT
+DTSTAMP:20260210T201856Z
+UID:c8976da2-34a2-4ff9-93ca-a75659bc5163@https://www.webuyanycar.com/
+SUMMARY:WeBuyAnyCar Appointment
+DTSTART:20260211T114000Z
+DTEND:20260211T120000Z
+DESCRIPTION:Please remember to bring:\n\nYour Vehicle Documents:\n- V5 document (or logbooks)\n- Car's service history\n- Valid MOT certificate\n\nYour ID:\n- Photographic proof of ID\n- A proof of address from the last 9 months\n\nYour Finance Details:\n- UK bank details\n- If there is outstanding finance, a letter from the finance company confirming their settlement figure\n\nHow To Find Us:\nundefined\n \n\nContact Details:\nPhone number: undefined\nEmail: undefined
+LOCATION:undefined, undefined, undefined, undefined, undefined
+END:VEVENT
+END:VCALENDAR
